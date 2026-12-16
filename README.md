@@ -4,7 +4,7 @@
 - Student ID: YOUR STUDENT ID HERE
 - Topic: Movies (Anime)
 
-Hardest part: WRITE ONE LINE ABOUT WHAT WAS HARDEST FOR YOU.
+
 
 ## Run it
 
